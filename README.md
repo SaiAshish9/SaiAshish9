@@ -101,6 +101,7 @@ I also worked as an mobile application developer at a U.K. based organisation fo
 <img width="100%" alt="Screenshot 2026-02-15 at 5 55 26 PM" src="https://github.com/user-attachments/assets/c66fe624-8b30-4fb1-bbc6-17705622c97e" />
 <img width="100%" alt="Screenshot 2024-01-04 at 11 01 40 PM" src="https://github.com/SaiAshish9/SaiAshish9/assets/43849911/55bf467f-87cb-4c4f-8c20-e626447740ed">
 <img width="100%" alt="Screenshot 2026-05-02 at 4 44 27 PM" src="https://github.com/user-attachments/assets/5d42b229-bbba-4187-bda7-0d62ef117894" />
+<img width="100%" alt="Screenshot 2026-12-04 194315" src="https://github.com/user-attachments/assets/f35a2343-9ab2-43c5-a90f-65a2d4b58719" />
 
 <br />
 <br />
@@ -109,7 +110,6 @@ I worked at several other indian start-ups as an software development intern.
 
 <br />
 
-<img width="100%" alt="Screenshot 2026-12-04 194315" src="https://github.com/user-attachments/assets/f35a2343-9ab2-43c5-a90f-65a2d4b58719" />
 <img width="100%" alt="Screenshot 2024-01-04 at 9 51 33 PM" src="https://github.com/SaiAshish9/SaiAshish9/assets/43849911/1e2b71bf-3a30-4e00-931d-ddacbf0ff4a2">
 
 <br />
