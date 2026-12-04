@@ -49,6 +49,10 @@ After graduation, I worked as a full stack developer at [Tekion Corp](https://ww
 <img width="100%" alt="awardco" src="https://github.com/user-attachments/assets/7af32606-3dac-462b-8f22-9445880d110b" />
 
 <br />
+
+<img width="100%" alt="Screenshot 2026-12-04 200537" src="https://github.com/user-attachments/assets/b5ce1715-79ef-4c25-b043-5fdc870b5e00" />
+
+<br />
 <br />
 
 
