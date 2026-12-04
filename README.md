@@ -109,6 +109,7 @@ I worked at several other indian start-ups as an software development intern.
 
 <br />
 
+<img width="100%" alt="Screenshot 2026-12-04 194315" src="https://github.com/user-attachments/assets/f35a2343-9ab2-43c5-a90f-65a2d4b58719" />
 <img width="100%" alt="Screenshot 2024-01-04 at 9 51 33 PM" src="https://github.com/SaiAshish9/SaiAshish9/assets/43849911/1e2b71bf-3a30-4e00-931d-ddacbf0ff4a2">
 
 <br />
