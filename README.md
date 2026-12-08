@@ -277,10 +277,6 @@ Here is a compilation of the languages I am proficient in:
 <br />
 
 <img width="100%" alt="a" src="https://github.com/user-attachments/assets/8b08b2f8-d27e-4703-9278-a890c80e5f8e" />
-<br />
-<br />
-
-<img width="100%" alt="Screenshot 2025-10-23 at 10 24 46 AM" src="https://github.com/user-attachments/assets/b99af67e-2401-4b26-a4d7-67772dc9b721" />
 
 <br />
 <br />
