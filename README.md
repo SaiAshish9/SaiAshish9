@@ -26,7 +26,7 @@ I'm currently pursuing an M.Sc. in Computer Science, specialising in Artificial 
 <br>
 <img width="100%" alt="WhatsApp Image 2026-12-02 at 11 54 00" src="https://github.com/user-attachments/assets/6876ed0c-703a-4dfd-afde-8c95dbfa37dc" />
 <br/>
-<img width="100%" alt="IMG_4034" src="https://github.com/user-attachments/assets/1f83b4ed-7604-4270-9ad2-402211a38fe2" />
+<img width="100%" alt="2026-12-09 155059" src="https://github.com/user-attachments/assets/cbbeacd4-a86f-4953-875a-cdf1a36bd209" />
 
 <br>
 <br>
