@@ -31,6 +31,14 @@ I'm currently pursuing an M.Sc. in Computer Science, specialising in Artificial 
 <br>
 <br>
 
+I worked closely with CEOs across multiple startups.
+
+<br>
+<img width="100%" alt="Gemini_Generated_Image_21eh0r21eh0r21eh" src="https://github.com/user-attachments/assets/8802a992-2530-46ac-a759-a8327e175057" />
+
+<br>
+<br>
+
 Regarding my experience, 
 
 I worked as a full stack developer at [Magnifi](https://magnifi.ai/) by [VideoVerse](https://vverse.ai/) remotely.
