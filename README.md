@@ -33,8 +33,8 @@ I'm currently pursuing an M.Sc. in Computer Science, specialising in Artificial 
 
 Sai has worked (/interacted) with CEOs across multiple startups.
 
-<br>
-<img width="100%" alt="Gemini_Generated_Image_21eh0r21eh0r21eh" src="https://github.com/user-attachments/assets/8802a992-2530-46ac-a759-a8327e175057" />
+<br/>
+<img width="100%" alt="Gemini_Generated_Image_uam9fguam9fguam9" src="https://github.com/user-attachments/assets/8d59baf7-5015-4fce-a0e4-476c27e724d7" />
 
 <br>
 <br>
