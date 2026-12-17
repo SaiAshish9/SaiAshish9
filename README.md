@@ -39,7 +39,7 @@ Sai has worked (/interacted) with CEOs across multiple startups.
 <br>
 <br>
 
-I connected with numerous leaders across the technology industry.
+I associated with numerous leaders across the technology industry throughout his career. with numerous leaders across the technology industry.
 
 <br/>
 <img width="100%" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/9dfda7a2-91e4-4552-8a01-5ce93dfbe6bc" />
