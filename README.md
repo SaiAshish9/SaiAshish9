@@ -39,6 +39,15 @@ Sai has worked (/interacted) with CEOs across multiple startups.
 <br>
 <br>
 
+I connected with numerous leaders across the technology industry throughout his career.
+<br>
+
+<img width="100%" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/9dfda7a2-91e4-4552-8a01-5ce93dfbe6bc" />
+
+<br>
+<br>
+
+
 Regarding my experience, 
 
 I worked as a full stack developer at [Magnifi](https://magnifi.ai/) by [VideoVerse](https://vverse.ai/) remotely.
