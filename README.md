@@ -31,7 +31,7 @@ I'm currently pursuing an M.Sc. in Computer Science, specialising in Artificial 
 <br>
 <br>
 
-Sai has worked (/interacted) with CEOs across multiple startups.
+I worked (/interacted) with CEOs across multiple startups.
 
 <br/>
 <img width="100%" alt="Gemini_Generated_Image_uam9fguam9fguam9" src="https://github.com/user-attachments/assets/8d59baf7-5015-4fce-a0e4-476c27e724d7" />
@@ -42,7 +42,8 @@ Sai has worked (/interacted) with CEOs across multiple startups.
 I associated with numerous leaders across the technology industry throughout his career. with numerous leaders across the technology industry.
 
 <br/>
-<img width="100%" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/9dfda7a2-91e4-4552-8a01-5ce93dfbe6bc" />
+
+<img width="100%" alt="Gemini_Generated_Image_6448e4369d7858a2" src="https://github.com/user-attachments/assets/3e5e810e-9001-4788-b970-0f2dd2aeac49" />
 
 <br>
 <br>
